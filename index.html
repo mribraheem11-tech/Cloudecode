@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="خالد للأزياء الرجالية — خياطة وأناقة رجالية بتفاصيل راقية" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>خالد للأزياء الرجالية</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="الرئيسية">
+        <span class="brand-mark">خ</span>
+        <span><strong>خالد</strong><small>للأزياء الرجالية</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="#home">الرئيسية</a><a href="#collection">المجموعة</a><a href="#tailoring">التفصيل</a><a href="#contact">تواصل معنا</a>
+      </nav>
+      <button class="cart-button" id="openCart" aria-label="فتح السلة">السلة <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">أناقة تُفصّل لك</p>
+        <h1>إطلالة رجالية راقية<br />بتفاصيل لا تُنسى</h1>
+        <p>تصاميم مختارة بعناية وخدمة تفصيل تجمع بين الحرفة التقليدية واللمسة العصرية.</p>
+        <div class="hero-actions"><a class="btn primary" href="#collection">تصفح المجموعة</a><a class="btn ghost" href="#tailoring">احجز موعد تفصيل</a></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid"><div><strong>خامات مختارة</strong><span>جودة تدوم</span></div><div><strong>تفصيل دقيق</strong><span>حسب مقاساتك</span></div><div><strong>خدمة شخصية</strong><span>من الاختيار حتى التسليم</span></div><div><strong>تواصل سريع</strong><span>عبر واتساب</span></div></div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow dark">مختاراتنا</p><h2>المجموعة المميزة</h2></div><div class="filters" id="filters"><button class="active" data-filter="all">الكل</button><button data-filter="suits">بدلات</button><button data-filter="thobes">دشاديش</button><button data-filter="shirts">قمصان</button><button data-filter="accessories">إكسسوارات</button></div></div>
+        <div class="products" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="tailoring section" id="tailoring">
+      <div class="container tailoring-grid">
+        <div><p class="eyebrow">خدمة التفصيل</p><h2>قطعة مصممة خصيصًا لك</h2><p>نبدأ بفهم ذوقك، ثم نأخذ المقاسات بدقة ونختار القماش والتفاصيل المناسبة حتى تحصل على قطعة تعبّر عنك.</p><a class="btn light" id="bookWhatsapp" href="#">احجز عبر واتساب</a></div>
+        <div class="steps"><article><span>01</span><div><h3>الاستشارة</h3><p>نناقش المناسبة، الأسلوب، والميزانية.</p></div></article><article><span>02</span><div><h3>المقاسات والخامة</h3><p>قياسات دقيقة واختيار قماش مناسب.</p></div></article><article><span>03</span><div><h3>التجربة والتسليم</h3><p>مراجعة اللمسات النهائية والتسليم.</p></div></article></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-card"><div><p class="eyebrow dark">نسعد بخدمتك</p><h2>ابدأ طلبك اليوم</h2><p>تواصل معنا للاستفسار عن المقاسات، الأسعار، أو حجز موعد تفصيل.</p></div><a class="btn primary" id="contactWhatsapp" href="#">تواصل عبر واتساب</a></div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-panel"><div class="cart-head"><h2>سلة المشتريات</h2><button id="closeCart">✕</button></div><div id="cartItems" class="cart-items"></div><div class="cart-footer"><div class="total"><span>الإجمالي</span><strong id="cartTotal">0 ر.ع</strong></div><button class="btn primary full" id="checkoutWhatsapp">إكمال الطلب عبر واتساب</button></div></div>
+  </aside>
+
+  <footer><div class="container footer-grid"><div class="brand footer-brand"><span class="brand-mark">خ</span><span><strong>خالد</strong><small>للأزياء الرجالية</small></span></div><p>أناقة رجالية مصنوعة بعناية.</p><p>© <span id="year"></span> جميع الحقوق محفوظة.</p></div></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
